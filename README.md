@@ -1,4 +1,4 @@
-# AI Web Scraper
+# AI Web Scr4
 
 The first half of this README is in English. The second half continues in Turkish.
 
